@@ -1,0 +1,44 @@
+# --- loot / captures (NEVER commit) ---
+loot/
+*.pcap
+*.pcapng
+*.cap
+*.db
+*.db-journal
+*.hccapx
+*.22000
+*.hc22000
+handshakes/
+wigle/
+
+# --- secrets / creds (NEVER commit) ---
+.env
+.env.*
+*.psk
+*.key
+*.pem
+*.p12
+*.pfx
+secrets*
+credentials*
+*_token*
+*.token
+wpa_supplicant*.conf
+*.conf.local
+
+# --- device runtime state + backups ---
+*.bak
+*.bak-*
+*-PRE-*
+state/
+backup/
+*.pid
+
+# --- os / editor junk ---
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
